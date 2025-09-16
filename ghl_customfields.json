@@ -1,0 +1,525 @@
+{
+    "customFields": [
+        {
+            "id": "1vDFfbWyQKEaJXMtivp2",
+            "name": "Closer Notes",
+            "fieldKey": "contact.closer_box",
+            "placeholder": "",
+            "dataType": "LARGE_TEXT",
+            "position": 1300
+        },
+        {
+            "id": "1yGOUKSXMVp8xDID9bBx",
+            "name": "Reason for Cancelling",
+            "fieldKey": "contact.reason_for_cancelling",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 500
+        },
+        {
+            "id": "2v8objSYHHJUBl7JbASM",
+            "name": "Maint. Fees Current?",
+            "fieldKey": "contact.maint_fees_current",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 550
+        },
+        {
+            "id": "4n0ulb8SzWCaX94nybFM",
+            "name": "Reason",
+            "fieldKey": "contact.reason",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 100
+        },
+        {
+            "id": "5RUs5oWzKKf5zefYG73r",
+            "name": "Why didn't U move Forward?",
+            "fieldKey": "contact.why_didnt_u_move_forward",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1100
+        },
+        {
+            "id": "7DPkBQ1uNepaxSS4E2I6",
+            "name": "Mortgage Balance",
+            "fieldKey": "contact.mortgage_balance",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 300
+        },
+        {
+            "id": "7SYA6HisAGvhc3lPwgDU",
+            "name": "Monthly Mort. Payment",
+            "fieldKey": "contact.monthly_mort_payment",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 350
+        },
+        {
+            "id": "6zGCcTDILfVQNYCjp5yB",
+            "name": "Credit Score?",
+            "fieldKey": "contact.credit_score",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 850
+        },
+        {
+            "id": "7beZwVzsYKW8boUEtR3U",
+            "name": "If Yes, What Company?",
+            "fieldKey": "contact.if_yes_what_company",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1050
+        },
+        {
+            "id": "89q6nHu9NZRzbsvQZqcO",
+            "name": "Reason Want Out 3",
+            "fieldKey": "contact.reason_want_out_3",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 800
+        },
+        {
+            "id": "9zTaKgfqf33U0JqMYJAi",
+            "name": "Date Purchased",
+            "fieldKey": "contact.date_purchased",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 150
+        },
+        {
+            "id": "FyS9wfP7lhoW5oavYZzO",
+            "name": "Upgraded: Yes/No- When",
+            "fieldKey": "contact.upgraded_yesno_when",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 200
+        },
+        {
+            "id": "HPnlJUPuGUb4u8DRG1Ed",
+            "name": "Notes",
+            "fieldKey": "contact.notes",
+            "placeholder": "",
+            "dataType": "LARGE_TEXT",
+            "position": 1212.5
+        },
+        {
+            "id": "HqQLYbU5reZ1PPpH2YJD",
+            "name": "Name of Developer",
+            "fieldKey": "contact.name_of_developer",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 50
+        },
+        {
+            "id": "K8ZehDba74L4g3Er4RdU",
+            "name": "Only Wants To Sell",
+            "fieldKey": "contact.only_wants_to_sell",
+            "placeholder": "",
+            "dataType": "CHECKBOX",
+            "position": 350,
+            "picklistOptions": [
+                "Yes"
+            ]
+        },
+        {
+            "id": "MwwYIKAEX5Lq5QOJAeUH",
+            "name": "If Yes, what Co. and when?",
+            "fieldKey": "contact.if_yes_what_co_and_when",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 950
+        },
+        {
+            "id": "NRyFy4JHSdQRJk8g2qxe",
+            "name": "Own Any Other Timeshares?",
+            "fieldKey": "contact.own_any_other_timeshares",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 100
+        },
+        {
+            "id": "QfuLL9tQmEHblEKDdkKE",
+            "name": "Ever Spoke to an Exit Co.?",
+            "fieldKey": "contact.ever_spoke_to_an_exit_co",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1000
+        },
+        {
+            "id": "SeTJyMKxiBiHFvxjFu8M",
+            "name": "Maintenance Fees",
+            "fieldKey": "contact.maintenance_fees",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 500
+        },
+        {
+            "id": "Uvqc5oYwGtyp2oTMu6Z7",
+            "name": "If No, how far behind?",
+            "fieldKey": "contact.if_no_how_far_behind",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 450
+        },
+        {
+            "id": "VZ0fmwFRCtVR464dJ4BJ",
+            "name": "Quote - 1 Time",
+            "fieldKey": "contact.quote__1_time",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1268.75
+        },
+        {
+            "id": "WjggW3uoLb1uVO3OANOp",
+            "name": "Reason Want Out 2",
+            "fieldKey": "contact.reason_want_out_2",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 750
+        },
+        {
+            "id": "X7MpBWt1R4uwx7RgU82C",
+            "name": "Resort #1",
+            "fieldKey": "contact.resort_1",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 450
+        },
+        {
+            "id": "XOwTxdqNbWZI8X5cHxMy",
+            "name": "Why R U Behind on Any Payments?",
+            "fieldKey": "contact.why_r_u_behind_on_any_payments",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 600
+        },
+        {
+            "id": "YeWi509rLfWv0gmXobMr",
+            "name": "Reason to cancel",
+            "fieldKey": "contact.reason_to_cancel",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 200
+        },
+        {
+            "id": "adNHd2hpTCd7E9xRRHGW",
+            "name": "Reason Want Out 1",
+            "fieldKey": "contact.reason_want_out_1",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 700
+        },
+        {
+            "id": "cxjv0jFTIkB3FDRLYi1H",
+            "name": "How much was quote?",
+            "fieldKey": "contact.how_much_was_quote",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1150
+        },
+        {
+            "id": "dJbF7T44V8KZF61VwHoH",
+            "name": "Sale Price",
+            "fieldKey": "contact.sale_price",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1237.5
+        },
+        {
+            "id": "igZ05G6RkPmri38FLFDW",
+            "name": "Developer Name",
+            "fieldKey": "contact.developer_name",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 150
+        },
+        {
+            "id": "kGclmuMFgxVDmhFsNbIj",
+            "name": "Fronter",
+            "fieldKey": "contact.fronter",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1200
+        },
+        {
+            "id": "nOhDfMkWk5ZqSQZTO1vO",
+            "name": "Ever Lost Money Trying Rent or Sell?",
+            "fieldKey": "contact.ever_lost_money_trying_rent_or_sell",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 900
+        },
+        {
+            "id": "vLkp75AqM0VobWg0iIu6",
+            "name": "Last time used?",
+            "fieldKey": "contact.last_time_used",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 650
+        },
+        {
+            "id": "vQtoXNDZ8V8DX7TEQiVU",
+            "name": "Mort. Paymnt Current?",
+            "fieldKey": "contact.mort_paymnt_current",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 400
+        },
+        {
+            "id": "v04SJXPJirFmGlVG3xjs",
+            "name": "Closer",
+            "fieldKey": "contact.closer",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1225
+        },
+        {
+            "id": "wyVSAXDdF9i5JRmzljYH",
+            "name": "Mortgage Paid Off?",
+            "fieldKey": "contact.mortgage_paid_off",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 250
+        },
+        {
+            "id": "xX1Me7XqbxYgUlrJEkxD",
+            "name": "Resort Name",
+            "fieldKey": "contact.resort_name",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 400
+        },
+        {
+            "id": "mGporMTpjPeMFDx5xtwO",
+            "name": "How much are your annual maintenance fees?",
+            "fieldKey": "contact.q5_how_much_are_your_annual_maintenance_fees",
+            "placeholder": "",
+            "dataType": "RADIO",
+            "position": 50,
+            "picklistOptions": [
+                "Under $1,000",
+                "$1,000–$2,000",
+                "Over $2,000",
+                "Unsure"
+            ]
+        },
+        {
+            "id": "mqV446UKVXvmYX1i7lI2",
+            "name": "Were you pressured into signing your timeshare contract?",
+            "fieldKey": "contact.q6_were_you_pressured_into_signing_your_timeshare_contract",
+            "placeholder": "",
+            "dataType": "CHECKBOX",
+            "position": 50,
+            "picklistOptions": [
+                "Yes, felt rushed or misled",
+                "No, felt informed",
+                "Unsure"
+            ]
+        },
+        {
+            "id": "92zNOIqveXWzDQ0slO6O",
+            "name": "Do you have a mortgage balance or monthly payments on your timeshare?",
+            "fieldKey": "contact.q3_do_you_have_a_mortgage_balance_or_monthly_payments_on_your_timeshare",
+            "placeholder": "",
+            "dataType": "TEXTBOX_LIST",
+            "position": 50,
+            "picklistOptions": [
+                {
+                    "id": "193e2dde-dcb9-49a4-ba2f-21c9b02edcb0",
+                    "label": "No mortgage",
+                    "prefillValue": ""
+                },
+                {
+                    "id": "b014fe7f-eacd-4822-81ca-7c1350a096a1",
+                    "label": "Mortgage balance: $",
+                    "prefillValue": ""
+                },
+                {
+                    "id": "522aa7ba-da01-4339-8cbb-efe7e035c359",
+                    "label": "Monthly payments: $",
+                    "prefillValue": ""
+                }
+            ]
+        },
+        {
+            "id": "JtMLEbGP6gHdvnpdVdOn",
+            "name": "When did you purchase your timeshare?",
+            "fieldKey": "contact.q2_when_did_you_purchase_your_timeshare",
+            "placeholder": "",
+            "dataType": "CHECKBOX",
+            "position": 50,
+            "picklistOptions": [
+                "Less than 1 year ago",
+                "1–5 years ago",
+                "5–10 years ago",
+                "Over 10 years ago"
+            ]
+        },
+        {
+            "id": "tC4hhLVS9W5osNAC6RtX",
+            "name": "What’s your biggest frustration with your timeshare?",
+            "fieldKey": "contact.q1_whats_your_biggest_frustration_with_your_timeshare",
+            "placeholder": "",
+            "dataType": "CHECKBOX",
+            "position": 50,
+            "picklistOptions": [
+                "High maintenance fees",
+                "Misleading sales tactics (e.g., “investment” promises)",
+                "Pressure to upgrade at sales events",
+                "Other"
+            ]
+        },
+        {
+            "id": "vgZm615V7NWHGSplZcHd",
+            "name": "Have you ever upgraded your timeshare? If yes, when?",
+            "fieldKey": "contact.q4_have_you_ever_upgraded_your_timeshare_if_yes_when",
+            "placeholder": "",
+            "dataType": "RADIO",
+            "position": 50,
+            "picklistOptions": [
+                "Never upgraded",
+                "Upgraded within last 2 years",
+                "Upgraded 2–5 years ago",
+                "Upgraded over 5 years ago"
+            ]
+        },
+        {
+            "id": "WLPPM1zTgHxSyYhFtiGM",
+            "name": "Points",
+            "fieldKey": "contact.points",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1231.25
+        },
+        {
+            "id": "QkcbFTeY0UitJth3JXY4",
+            "name": "Additional Property Info",
+            "fieldKey": "contact.additional_property_info",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1234.375
+        },
+        {
+            "id": "ohY8662HsVKI5vSEBM8H",
+            "name": "Quote - Payments",
+            "fieldKey": "contact.quote__payments",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1253.125
+        },
+        {
+            "id": "D2SAdhkK92nYLLHBwdW1",
+            "name": "Quote - Payments Opt 2",
+            "fieldKey": "contact.quote__payments_opt_2",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1284.375
+        },
+        {
+            "id": "7WCcaLIYmUpwEl0WST5a",
+            "name": "Quote - Payments Opt 3",
+            "fieldKey": "contact.quote__payments_opt_3",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1292.1875
+        },
+        {
+            "id": "Uo1hKMov19Y5fWMlP9vA",
+            "name": "Quote - Payments Opt 4",
+            "fieldKey": "contact.quote__payments_opt_4",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1296.09375
+        },
+        {
+            "id": "b7OabEbkRcCL1p5jTWta",
+            "name": "Closer Notes",
+            "fieldKey": "contact.closer_notes",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1675
+        },
+        {
+            "id": "1lG1nLOj9nToFIKjimOw",
+            "name": "Annual Cost",
+            "fieldKey": "contact.annual_cost",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1725
+        },
+        {
+            "id": "R1qjsBZ8PQzZgDLLQTZY",
+            "name": "Loan Payoff",
+            "fieldKey": "contact.loan_payoff",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1775
+        },
+        {
+            "id": "0xglOJdiT7hn6NZcPlI1",
+            "name": "Months Remaining",
+            "fieldKey": "contact.months_remaining",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1825
+        },
+        {
+            "id": "DvlFtXBrUfjjLdb5vYBh",
+            "name": "MTN Fee Cost",
+            "fieldKey": "contact.mtn_fee_cost",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1875
+        },
+        {
+            "id": "gcQi55B6ul2SXFkim8GF",
+            "name": "Total Savings",
+            "fieldKey": "contact.total_savings",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1925
+        },
+        {
+            "id": "DsjLIIMOJZPyRwOfsQyN",
+            "name": "Contract Number",
+            "fieldKey": "contact.contract_number",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 1975
+        },
+        {
+            "id": "Qh3yb2iD9UivlqlXX0VM",
+            "name": "Call Back When?",
+            "fieldKey": "contact.call_back_when",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 2025
+        },
+        {
+            "id": "O1ac54ANEcf6gah82VPY",
+            "name": "Are there Notes?",
+            "fieldKey": "contact.are_there_notes",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 2075
+        },
+        {
+            "id": "HsQBk4NOvwNIF7gl8VdM",
+            "name": "Deeded Location",
+            "fieldKey": "contact.deeded_location",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 2125
+        },
+        {
+            "id": "V28Z1k0IBaSExrIyryFn",
+            "name": "Loan Amount",
+            "fieldKey": "contact.loan_amount",
+            "placeholder": "",
+            "dataType": "TEXT",
+            "position": 2175
+        }
+    ]
+}

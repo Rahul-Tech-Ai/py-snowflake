@@ -1,0 +1,149 @@
+Presentation Content (for presentation.pptx)
+
+Slide 1: Title Slide
+Title: Peer-to-Peer Lending Data Warehouse Implementation
+
+Subtitle: Building a Scalable Data Solution with Snowflake
+
+Your Name
+
+Date
+
+Slide 2: Project Overview
+Business Problem: Need to track peer-to-peer lending data with historical changes
+
+Objectives:
+
+Load initial loan data from December 2018
+
+Process monthly delta files with changes
+
+Maintain current and historical views of loan data
+
+Create a scalable, repeatable process
+
+Slide 3: Data Architecture
+Diagram showing:
+
+Raw CSV files → Staging table → Dimension/Fact tables
+
+Star schema design with fact and dimension tables
+
+SCD Type 2 implementation for historical tracking
+
+Slide 4: Technology Stack
+Snowflake: Cloud data platform
+
+Python: Data processing and loading
+
+Pandas: Data manipulation
+
+Snowflake Connector: Python-Snowflake integration
+
+Slide 5: Data Model Design
+Fact Table: FACT_LOANS (loan metrics and current state)
+
+Dimension Tables:
+
+DIM_MEMBER (borrower information)
+
+DIM_LOAN_DETAILS (loan attributes)
+
+History Table: DIM_LOAN_HISTORY (SCD Type 2 for tracking changes)
+
+Slide 6: Initial Data Loading Process
+Create tables in Snowflake
+
+Load CSV data to staging table
+
+Process data into dimension tables
+
+Load fact table with current loan information
+
+Populate history table with initial state
+
+Slide 7: Delta Processing Approach
+Identify changed records in delta file
+
+Update existing records in history table (set valid_to)
+
+Insert new records with current timestamp
+
+Update fact table with latest values
+
+Handle new loans and changed loans
+
+Slide 8: Automation with Snowflake
+Stored procedures for data processing
+
+Scheduled tasks for monthly processing
+
+Error handling and logging
+
+Slide 9: Query Examples
+Current loan status and metrics
+
+Historical changes for specific loans
+
+Loan performance by grade
+
+Member loan summaries
+
+Slide 10: Demo Overview
+Show database structure in Snowflake
+
+Demonstrate initial data loading
+
+Show delta processing
+
+Query current and historical data
+
+Slide 11: Challenges and Solutions
+Challenge: Handling large datasets
+
+Solution: Snowflake's scalable compute
+
+Challenge: Tracking historical changes
+
+Solution: SCD Type 2 implementation
+
+Challenge: Repeatable process
+
+Solution: Stored procedures and tasks
+
+Slide 12: Future Enhancements
+Additional data sources (payments, borrower demographics)
+
+Advanced analytics and machine learning
+
+Real-time data processing
+
+Enhanced monitoring and alerting
+
+Slide 13: Lessons Learned
+Importance of proper data modeling
+
+Benefits of cloud data platforms
+
+Value of automation in data pipelines
+
+Need for comprehensive testing
+
+Slide 14: Q&A
+Open floor for questions
+
+Contact information
+
+Implementation Steps
+Set up your Snowflake account and note your credentials
+
+Update the config/.env file with your Snowflake credentials
+
+Install required packages: pip install -r requirements.txt
+
+Run the Python script: python src/p2p_data_pipeline.py
+
+Execute the SQL procedures in Snowflake: Run the commands from src/snowflake_procedures.sql
+
+Test with sample queries from src/sample_queries.sql
+

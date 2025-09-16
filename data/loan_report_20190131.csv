@@ -1,0 +1,4 @@
+id,member_id,loan_amnt,funded_amnt,term,int_rate,installment,grade,sub_grade,emp_title,emp_length,home_ownership,annual_inc,verification_status,issue_d,loan_status,purpose,title,zip_code,addr_state,dti
+1,1001,10000,10000,"36 months",10.5,325.5,"B","B2","Engineer","5 years","RENT",75000,"Verified","Dec-2018","Fully Paid","credit_card","Personal loan","100xx","CA",15.5
+2,1002,8000,8000,"36 months",12.5,267.5,"C","C3","Teacher","10 years","MORTGAGE",60000,"Source Verified","Dec-2018","Current","car","Car loan","200xx","TX",18.2
+4,1004,12000,12000,"36 months",11.2,395.2,"B","B1","Accountant","3 years","RENT",68000,"Verified","Jan-2019","Current","credit_card","Credit card consolidation","400xx","FL",16.7
